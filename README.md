@@ -117,13 +117,13 @@ To upload the code to your robot:
 6. Once the upload is complete, disconnect the board from your computer.
 7. Turn on Alex using the switch on the multifunction expansion board.
 
+Alex will boot up and start running his personality system.
+
 ![Mind+ IDE - MicroPython Code Mode.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-20.png)
 
 ![Mind+ IDE - Connecting the board.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-19.png)
 
 ![Mind+ IDE - Uploading the code.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-18.png)
-
-Alex will boot up and start running his personality system!
 
 ## How It Works
 
