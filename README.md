@@ -101,8 +101,6 @@ Double-check all the connections before turning on the robot.
 
 ![Top-front view of the desktop buddy.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-15.jpg)
 
-![Desktop buddy alongside a smartphone showing the driving control webpage.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-9.jpg)
-
 ## Programming
 
 Alex runs MicroPython code on the UNIHIKER K10.
