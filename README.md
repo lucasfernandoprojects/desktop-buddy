@@ -45,7 +45,7 @@ To build Alex, you'll need the following components:
 | 2 x [M2.5x5mm screws](https://pt.aliexpress.com/item/1005006995421098.html?spm=a2g0o.productlist.main.2.741045b7Y5RI7m&algo_pvid=54113ae8-df20-4d06-9098-9219a9a59830&algo_exp_id=54113ae8-df20-4d06-9098-9219a9a59830-1&pdp_ext_f=%7B%22order%22%3A%2219296%22%2C%22eval%22%3A%221%22%2C%22orig_sl_item_id%22%3A%221005006995421098%22%2C%22orig_item_id%22%3A%221005006674812661%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%212.44%211.18%21%21%2116.15%217.81%21%4021030f4a17960398085204024e1098%2112000038985462862%21sea%21BR%214289923572%21X%211%210%21n_tag%3A-29919%3Bd%3Ab0450041%3Bm03_new_user%3A-29895&curPageLogUid=hQePgZI8nZUC&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005006995421098%7C_p_origin_prod%3A1005006674812661) | Used to assemble the robot |
 | 3D-printed parts | Robot enclosure and structural components |
 
-The estimated cost of the project is approximately $60, depending on where you purchase the components.
+The estimated cost of the project is approximately $60, depending on where you purchase the components. Keep in mind that this estimation doesn't include taxes and shipping.
 
 ![Photo of the components over a green background.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-8-1.jpg)
 
