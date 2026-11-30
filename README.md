@@ -59,7 +59,7 @@ The repository is organized into the following folders:
 
 ```text
 /
-├── 3D-printing/
+├── 3d-printing/
 │   └── 3D models for printing Alex
 │
 ├── code/
