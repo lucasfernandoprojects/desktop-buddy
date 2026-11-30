@@ -1,4 +1,4 @@
-# Alex – Desktop Buddy Robot
+# Alex - Desktop Buddy Robot
 
 ![Photo of the desktop buddy over a green background.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-1.jpg)
 
@@ -152,7 +152,7 @@ The webpage address is **http://192.168.4.1**
 
 The web interface includes controls that allow you to drive Alex around remotely. You can use this mode to move Alex around your desk and explore his surroundings.
 
-If you press **button B**, it turns off the driving mode and go back to the personality mode.
+If you press **button B**, it turns off the driving mode and goes back to the personality mode.
 
 ![Desktop buddy alongside a smartphone showing the driving control webpage.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-9.jpg)
 
