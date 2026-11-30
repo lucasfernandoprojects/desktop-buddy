@@ -142,7 +142,7 @@ His facial expressions and sounds change depending on what's happening, making y
 
 ### Driving Mode
 
-Press button **A** on the UNIHIKER K10 to switch Alex to driving mode.
+Press **button A** on the UNIHIKER K10 to switch Alex to driving mode.
 
 In this mode, Alex creates his own Wi-Fi network called **CompanionRobot**.
 
@@ -151,6 +151,8 @@ Connect your phone to this network and access the web page hosted directly on th
 The webpage address is **http://192.168.4.1**
 
 The web interface includes controls that allow you to drive Alex around remotely. You can use this mode to move Alex around your desk and explore his surroundings.
+
+If you press **button B**, it turns off the driving mode and go back to the personality mode.
 
 ![Desktop buddy alongside a smartphone showing the driving control webpage.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-9.jpg)
 
