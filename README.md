@@ -127,6 +127,9 @@ Alex will boot up and start running his personality system.
 
 ![Mind+ IDE - Uploading the code.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-18.png)
 
+> [!NOTE]
+> The sound effects used in this project were downloaded from [Conte de Fées](https://conte-de-fees.com/), a free BGM and voice-sample website that has been running since 2003. Its materials are free to use under the site's terms and are free from content ID claims.
+
 ## How It Works
 
 Alex has a personality system that allows him to react to different interactions.
