@@ -55,7 +55,7 @@ The estimated cost of the project is approximately $60, depending on where you p
 ![Photo of the additional materials over a green background.](https://github.com/lucasfernandoprojects/desktop-buddy/blob/main/photos/photo-8-3.jpg)
 
 > [!IMPORTANT]
-> Some links may be affiliate links. If you purchase a product or service with the links that I provide, I may receive a small commission. There is no additional charge to you, and I appreciate your support of my channel.
+> Some links may be affiliate links. If you purchase a product or service with the links that I provide, I may receive a small commission. There is no additional charge to you, and I appreciate your support of my work.
 
 ## Repository Structure
 
